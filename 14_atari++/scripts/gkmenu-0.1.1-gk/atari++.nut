@@ -27,6 +27,7 @@ function atarixl(ret)
     ret.throttle_stick <- 0;
 
     ret.screen_update_method <- GK_SCREEN_UPDATE_PARTIAL_NOREADBACK;
+    ret.screen_refresh <- 50;
 
 	if(!("params" in ret))
 	{

@@ -17,6 +17,7 @@ function game(name, desc = "", ret = null, param_append = [])
         ret.screen_h <- 480;
         ret.screen_pf <- GK_PIXELFORMAT_RGB565;
         ret.screen_ignore_vsync <- false;
+        ret.screen_refresh <- 60;
         ret.keymap <- {
             [GK_KEYLEFT] = GK_SCANCODE_LEFT,
             [GK_KEYRIGHT] = GK_SCANCODE_RIGHT,
@@ -43,8 +44,8 @@ function game(name, desc = "", ret = null, param_append = [])
         ret.gamepad_is_mouse <- false;
         ret.tilt_is_joystick <- false;
         ret.tilt_is_keypad <- false;
-	ret.touch_is_mouse <- false;
-	ret.joystick_is_joystick <- false;
+        ret.touch_is_mouse <- false;
+        ret.joystick_is_joystick <- false;
         ret.fname <- "";
         ret.cwd <- "/";
 	ret.graphics_texture_size <- 0;

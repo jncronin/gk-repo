@@ -11,6 +11,7 @@ ret.params <- [
 ret.screen_w <- 320;
 ret.screen_h <- 240;
 ret.screen_pf <- GK_PIXELFORMAT_RGB565;
+ret.screen_refresh <- 70;
 
 ret.left_stick <- GK_STICK_JOY0;
 ret.right_stick <- GK_STICK_JOY1;

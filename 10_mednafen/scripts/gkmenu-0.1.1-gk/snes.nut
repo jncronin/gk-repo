@@ -8,6 +8,7 @@ function snes(ret)
 
 	ret.screen_w <- 256;
 	ret.screen_h <- 224;
+    ret.screen_refresh <- 60099;
 
     local keymap = {
         [::GK_KEYLEFT] = ::GK_SCANCODE_A,
