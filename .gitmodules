@@ -58,3 +58,6 @@
 [submodule "src/CnC_and_Red_Alert"]
 	path = src/CnC_and_Red_Alert
 	url = https://github.com/jncronin/CnC_and_Red_Alert
+[submodule "src/vdrift"]
+	path = src/vdrift
+	url = https://github.com/jncronin/vdrift
