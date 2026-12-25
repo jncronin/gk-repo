@@ -30,6 +30,14 @@ function snes(ret)
     };
     ret.keymap <- keymap;
 
+    ret.oled_images <-
+    {
+        [::GK_KEYA] = "img/oled_b.png",
+        [::GK_KEYB] = "img/oled_a.png",
+        [::GK_KEYX] = "img/oled_y.png",
+        [::GK_KEYY] = "img/oled_x.png"
+    };
+
 	ret.params.extend([
 		"-snes_faust.correct_aspect", "0",
 		"-snes_faust.renderer", "mt",
