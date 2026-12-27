@@ -68,6 +68,11 @@ function mupen(ret)
 
 	ret.img <- "img/n64.png";
 	ret.osd <- "osd/mupen64-osd.nut";
+    ret.oled_images <-
+    {
+        [::GK_KEYA] = "img/oled_a.png",
+        [::GK_KEYB] = "img/oled_b.png",
+    };
 
 	return ret;
 }

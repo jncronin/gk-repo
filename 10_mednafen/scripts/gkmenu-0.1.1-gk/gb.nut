@@ -24,5 +24,11 @@ function gb(ret)
     };
     ret.keymap <- keymap;
 
+    ret.oled_images <-
+    {
+        [::GK_KEYA] = "img/oled_b.png",
+        [::GK_KEYB] = "img/oled_a.png",
+    };
+
     return ret;
 }

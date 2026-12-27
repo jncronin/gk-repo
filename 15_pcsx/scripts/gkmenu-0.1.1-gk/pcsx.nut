@@ -45,6 +45,13 @@ function pcsx(ret)
 
     ret.img <- "img/psx.png";
     ret.osd <- "osd/pcsx-osd.nut";
+    ret.oled_images <-
+    {
+        [::GK_KEYA] = "img/oled_cross.png",
+        [::GK_KEYB] = "img/oled_circle.png",
+        [::GK_KEYX] = "img/oled_square.png",
+        [::GK_KEYY] = "img/oled_triangle.png"
+    };
 
     return ret;
 }

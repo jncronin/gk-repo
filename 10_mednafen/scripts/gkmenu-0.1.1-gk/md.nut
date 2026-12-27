@@ -33,6 +33,13 @@ function md(ret)
 
     ret.img <- "img/md.png";
 
+    ret.oled_images <-
+    {
+        [::GK_KEYA] = "img/oled_a.png",
+        [::GK_KEYB] = "img/oled_b.png",
+        [::GK_KEYX] = "img/oled_c.png",
+    };
+
     return ret;
 }
 

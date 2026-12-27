@@ -21,6 +21,12 @@ function sms(ret)
     };
     ret.keymap <- keymap;
 
+    ret.oled_images <-
+    {
+        [::GK_KEYA] = "img/oled_1.png",
+        [::GK_KEYB] = "img/oled_2.png",
+    };
+
     ret.img <- "img/sms.png";
 
     return ret;

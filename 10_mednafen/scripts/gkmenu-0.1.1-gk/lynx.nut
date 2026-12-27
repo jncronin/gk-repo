@@ -26,6 +26,12 @@ function lynx(ret)
 
     ret.img <- "img/lynx.png";
 
+    ret.oled_images <-
+    {
+        [::GK_KEYA] = "img/oled_b.png",
+        [::GK_KEYB] = "img/oled_a.png",
+    };
+
 	ret.screen_ignore_vsync <- false;
 	ret.screen_overwritten_each_frame <- false;
 
